@@ -74,7 +74,7 @@ const configMensagem = document.getElementById("configMensagem");
 const painelGerenciar = document.querySelector('.painel');
 
 const ADMIN_PASS_KEY = "adminPassword";
-const defaultAdminPassword = "1234";
+const defaultAdminPassword = "1910";
 
 let categoriaAtiva = null;
 let adminAutenticado = false;
