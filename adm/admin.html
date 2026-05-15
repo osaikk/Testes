@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../style.css">
+  <title>Painel Administrativo</title>
+</head>
+<body>
+    
+  <header>
+    GERENCIAMENTO DOS PRODUTOS
+  </header>
+
+  <div class="admin-login" id="adminLoginSection">
+    <h2>Painel Administrativo</h2>
+    <input type="password" id="adminSenha" placeholder="Senha de administrador">
+    <button type="button" id="btnEntrar">Entrar</button>
+    <p id="adminMensagem" class="mensagem-erro"></p>
+  </div>
+
+  <div class="admin-panel" id="adminPanel">
+    <button type="button" id="adminConfigIcon" class="admin-config-icon" title="Configurações">⚙️</button>
+    <div class="config-panel" id="configPanel">
+      <h3>Configurações do administrador</h3>
+      <label for="novaSenhaAdmin">Nova senha</label>
+      <input type="password" id="novaSenhaAdmin" placeholder="Nova senha">
+      <label for="confirmarSenhaAdmin">Confirmar senha</label>
+      <input type="password" id="confirmarSenhaAdmin" placeholder="Confirmar senha">
+      <button type="button" id="btnSalvarConfig">Salvar configurações</button>
+      <button type="button" id="btnFecharConfig" class="botao-secundario">Fechar</button>
+      <p id="configMensagem" class="config-mensagem"></p>
+    </div>
+
+    <div class="painel" style="display: none;">
+      <h2>Gerenciar produtos</h2>
+      <input type="text" id="nomeProduto" placeholder="Nome do produto">
+      <input type="text" id="precoProduto" placeholder="Preço">
+      <input type="text" id="imagemProduto" placeholder="URL da imagem">
+      <input type="text" id="linkProduto" placeholder="Link afiliado">
+      <select id="categoriaProduto">
+        <option value="">Selecione uma categoria</option>
+        <option value="Eletrodomésticos">Eletrodomésticos</option>
+        <option value="Acessórios">Acessórios</option>
+        <option value="Vestuário">Vestuário</option>
+        <option value="Alimentos">Alimentos</option>
+      </select>
+      <button type="button" id="btnAdicionar">Adicionar Produto</button>
+    </div>
+
+    <div class="pesquisa">
+      <input type="text" id="campoPesquisa" placeholder="Buscar produtos...">
+    </div>
+
+    <div class="categorias" id="categorias"></div>
+
+    <main id="produtos"></main>
+  </div>
+
+
+  <a href="../index.html">Voltar para a loja</a>
+  <script src="../script.js"></script>
+</body>
+</html>
